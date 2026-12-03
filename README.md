@@ -1,0 +1,1 @@
+"target_group_2026_11_19.Rmd" was used to generate species distribution models. The ESM270P_PollenNation repository contains all necessary input layers for the model, but file path names for these layers within the R Markdown will need to be modified. 
